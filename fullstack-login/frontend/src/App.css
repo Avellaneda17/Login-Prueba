@@ -1,0 +1,127 @@
+/* Elimino estilos de rotación/logo y uso solo los estilos de la aplicación */
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Centraliza y mejora la disposición de la aplicación */
+.App {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    /* Asegúrate de que el contenido del App no se estire demasiado */
+    max-width: 600px; 
+    margin: 0 auto;
+    color: #333; /* Color de texto más legible */
+}
+
+/* --- Tarjeta de Autenticación (Contenedor del Formulario) --- */
+.auth-container {
+    background-color: rgb(103, 103, 103);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Sombra más profunda */
+    width: 100%; /* Ocupa el 100% del max-width del .App (600px) */
+    max-width: 380px; /* Tamaño máximo para el formulario */
+    margin-top: 20px;
+    text-align: left;
+}
+
+.auth-container h2 {
+    text-align: center;
+    color: #34495e;
+    margin-bottom: 20px;
+}
+
+/* --- Estilos de Input --- */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 0.9em;
+    color: #555;
+}
+
+input[type="email"], 
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 5px 0 20px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box; 
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input[type="email"]:focus, 
+input[type="password"]:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+/* --- Estilos de Botón de Formulario (Submit) --- */
+.submit-button {
+    background-color: #007bff; /* Azul primario */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1.1em;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.submit-button:hover {
+    background-color: #0056b3;
+}
+
+/* --- Estilos de Botones de Pestaña (Alternar Vistas) --- */
+.view-toggle-buttons button {
+    background-color: #ecf0f1;
+    color: #34495e;
+    padding: 8px 15px;
+    border: 1px solid #bdc3c7;
+    margin: 0 5px;
+    transition: all 0.2s;
+}
+
+.view-toggle-buttons button:hover {
+    background-color: #dcdfe4;
+    border-color: #34495e;
+}
+
+/* Mensajes */
+.message-box {
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.message-box.error {
+    background-color: #fce4e4;
+    color: #c70039;
+    border: 1px solid #e74c3c;
+}
+
+.message-box.success {
+    background-color: #e6f7e9;
+    color: #27ae60;
+    border: 1px solid #2ecc71;
+}
+
+.App h1 {
+    color: #34495e;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
